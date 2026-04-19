@@ -1,0 +1,304 @@
+{
+  "listings": [
+    {
+      "id": "l001",
+      "title": "iPhone 15 Pro Max 256GB – Space Black",
+      "description": "Excellent condition, used for 4 months. No scratches, original box and all accessories included. Battery health at 97%.",
+      "price": 1299.00,
+      "category": "ELECTRONICS",
+      "seller_id": "u001",
+      "seller_name": "Arjun Mehta",
+      "image_urls": [
+        "https://picsum.photos/seed/iphone15/400/300"
+      ],
+      "location": "Toronto, ON",
+      "created_at": 1744070400000,
+      "updated_at": 1744070400000
+    },
+    {
+      "id": "l002",
+      "title": "IKEA KALLAX 4x4 Shelf Unit – White",
+      "description": "Great condition, some minor scuffs on the bottom. All 16 inserts included. Must pick up – Mississauga.",
+      "price": 120.00,
+      "category": "FURNITURE",
+      "seller_id": "u002",
+      "seller_name": "Sara Mackenzie",
+      "image_urls": [
+        "https://picsum.photos/seed/kallax/400/300"
+      ],
+      "location": "Mississauga, ON",
+      "created_at": 1743984000000,
+      "updated_at": 1743984000000
+    },
+    {
+      "id": "l003",
+      "title": "2022 Trek Marlin 5 Mountain Bike",
+      "description": "Barely used – 3 rides total. 21-speed Shimano gears, 29\" wheels, hydraulic disc brakes. Selling due to relocation.",
+      "price": 750.00,
+      "category": "SPORTS",
+      "seller_id": "u003",
+      "seller_name": "Derek Lam",
+      "image_urls": [
+        "https://picsum.photos/seed/trek/400/300"
+      ],
+      "location": "Vancouver, BC",
+      "created_at": 1743897600000,
+      "updated_at": 1743897600000
+    },
+    {
+      "id": "l004",
+      "title": "Sony WH-1000XM5 Noise Cancelling Headphones",
+      "description": "Like new. Purchased 2 months ago. Comes with original case and cables. ANC works flawlessly.",
+      "price": 280.00,
+      "category": "ELECTRONICS",
+      "seller_id": "u004",
+      "seller_name": "Priya Nair",
+      "image_urls": [
+        "https://picsum.photos/seed/sony/400/300"
+      ],
+      "location": "Calgary, AB",
+      "created_at": 1743811200000,
+      "updated_at": 1743811200000
+    },
+    {
+      "id": "l005",
+      "title": "Lululemon Align Leggings – Size 6, Black",
+      "description": "Worn twice, washed on gentle. No pilling. Perfect condition.",
+      "price": 65.00,
+      "category": "CLOTHING",
+      "seller_id": "u005",
+      "seller_name": "Olivia Chen",
+      "image_urls": [
+        "https://picsum.photos/seed/lulu/400/300"
+      ],
+      "location": "Ottawa, ON",
+      "created_at": 1743724800000,
+      "updated_at": 1743724800000
+    },
+    {
+      "id": "l006",
+      "title": "MacBook Pro 14\" M3 Pro – 18GB RAM, 512GB SSD",
+      "description": "10 months old, always used with a sleeve. Screen is perfect, no dead pixels. Comes with original charger.",
+      "price": 1850.00,
+      "category": "ELECTRONICS",
+      "seller_id": "u006",
+      "seller_name": "James Okonkwo",
+      "image_urls": [
+        "https://picsum.photos/seed/macbook/400/300"
+      ],
+      "location": "Montreal, QC",
+      "created_at": 1743638400000,
+      "updated_at": 1743638400000
+    },
+    {
+      "id": "l007",
+      "title": "LEGO Technic Bugatti Chiron 42083",
+      "description": "Fully built and displayed, never played with. All pieces present, original box and instructions.",
+      "price": 200.00,
+      "category": "TOYS",
+      "seller_id": "u007",
+      "seller_name": "Fatima Al-Hassan",
+      "image_urls": [
+        "https://picsum.photos/seed/lego/400/300"
+      ],
+      "location": "Edmonton, AB",
+      "created_at": 1743552000000,
+      "updated_at": 1743552000000
+    },
+    {
+      "id": "l008",
+      "title": "Dyson V15 Detect Cordless Vacuum",
+      "description": "Bought 8 months ago, excellent suction. Comes with all attachments and charger. Reason for selling: bought a robot vacuum.",
+      "price": 450.00,
+      "category": "HOME",
+      "seller_id": "u008",
+      "seller_name": "Marco Rossi",
+      "image_urls": [
+        "https://picsum.photos/seed/dyson/400/300"
+      ],
+      "location": "Toronto, ON",
+      "created_at": 1743465600000,
+      "updated_at": 1743465600000
+    },
+    {
+      "id": "l009",
+      "title": "2019 Honda Civic LX – 68,000 km",
+      "description": "One owner, no accidents, regular oil changes. Winter tires included. Certified pre-owned history available.",
+      "price": 19500.00,
+      "category": "VEHICLES",
+      "seller_id": "u009",
+      "seller_name": "Nicole Tremblay",
+      "image_urls": [
+        "https://picsum.photos/seed/civic/400/300"
+      ],
+      "location": "Laval, QC",
+      "created_at": 1743379200000,
+      "updated_at": 1743379200000
+    },
+    {
+      "id": "l010",
+      "title": "Atomic Habits by James Clear – Hardcover",
+      "description": "Read once, perfect condition. No highlights or writing inside.",
+      "price": 15.00,
+      "category": "BOOKS",
+      "seller_id": "u010",
+      "seller_name": "Kwame Asante",
+      "image_urls": [
+        "https://picsum.photos/seed/book/400/300"
+      ],
+      "location": "Winnipeg, MB",
+      "created_at": 1743292800000,
+      "updated_at": 1743292800000
+    },
+    {
+      "id": "l011",
+      "title": "Weber Genesis E-325s Gas BBQ",
+      "description": "2 seasons old, well maintained. Includes cover and grill brush. Buyer must arrange transport.",
+      "price": 600.00,
+      "category": "HOME",
+      "seller_id": "u011",
+      "seller_name": "David Park",
+      "image_urls": [
+        "https://picsum.photos/seed/weber/400/300"
+      ],
+      "location": "Brampton, ON",
+      "created_at": 1743206400000,
+      "updated_at": 1743206400000
+    },
+    {
+      "id": "l012",
+      "title": "Canada Goose Expedition Parka – Men's Medium, Navy",
+      "description": "3 years old, dry-cleaned last season. Down fill still excellent. Minor wear on cuffs.",
+      "price": 550.00,
+      "category": "CLOTHING",
+      "seller_id": "u012",
+      "seller_name": "Isabelle Roy",
+      "image_urls": [
+        "https://picsum.photos/seed/goose/400/300"
+      ],
+      "location": "Quebec City, QC",
+      "created_at": 1743120000000,
+      "updated_at": 1743120000000
+    },
+    {
+      "id": "l013",
+      "title": "Nintendo Switch OLED – White, with 3 games",
+      "description": "Games included: Zelda Tears of the Kingdom, Mario Kart 8, Animal Crossing. Excellent condition.",
+      "price": 380.00,
+      "category": "ELECTRONICS",
+      "seller_id": "u013",
+      "seller_name": "Tommy Nguyen",
+      "image_urls": [
+        "https://picsum.photos/seed/switch/400/300"
+      ],
+      "location": "Hamilton, ON",
+      "created_at": 1743033600000,
+      "updated_at": 1743033600000
+    },
+    {
+      "id": "l014",
+      "title": "Herman Miller Aeron Chair – Size B, Remastered",
+      "description": "Purchased in 2022 for home office. PostureFit SL, fully adjustable arms. No tears in mesh.",
+      "price": 900.00,
+      "category": "FURNITURE",
+      "seller_id": "u014",
+      "seller_name": "Christine Leung",
+      "image_urls": [
+        "https://picsum.photos/seed/aeron/400/300"
+      ],
+      "location": "Burnaby, BC",
+      "created_at": 1742947200000,
+      "updated_at": 1742947200000
+    },
+    {
+      "id": "l015",
+      "title": "Callaway Rogue ST Max Driver – 10.5°",
+      "description": "Hit about 15 rounds. Headcover included. Shaft: Project X HZRDUS Smoke 50g Regular.",
+      "price": 220.00,
+      "category": "SPORTS",
+      "seller_id": "u015",
+      "seller_name": "Brian Holden",
+      "image_urls": [
+        "https://picsum.photos/seed/golf/400/300"
+      ],
+      "location": "Kelowna, BC",
+      "created_at": 1742860800000,
+      "updated_at": 1742860800000
+    },
+    {
+      "id": "l016",
+      "title": "Kindle Paperwhite 11th Gen – 8GB, Black",
+      "description": "Used for 1 year, no scratches on screen. Case not included. Great for travel.",
+      "price": 90.00,
+      "category": "ELECTRONICS",
+      "seller_id": "u016",
+      "seller_name": "Ananya Sharma",
+      "image_urls": [
+        "https://picsum.photos/seed/kindle/400/300"
+      ],
+      "location": "Scarborough, ON",
+      "created_at": 1742774400000,
+      "updated_at": 1742774400000
+    },
+    {
+      "id": "l017",
+      "title": "Vitamix 5200 Blender – Black",
+      "description": "Used twice, practically brand new. Blends anything. Retail $699.",
+      "price": 350.00,
+      "category": "HOME",
+      "seller_id": "u017",
+      "seller_name": "Laura Fontaine",
+      "image_urls": [
+        "https://picsum.photos/seed/vitamix/400/300"
+      ],
+      "location": "Gatineau, QC",
+      "created_at": 1742688000000,
+      "updated_at": 1742688000000
+    },
+    {
+      "id": "l018",
+      "title": "Arc'teryx Beta AR Jacket – Men's Large, Black",
+      "description": "2 years old, Gore-Tex Pro shell. Small seam tape repair on left sleeve, otherwise perfect.",
+      "price": 400.00,
+      "category": "CLOTHING",
+      "seller_id": "u018",
+      "seller_name": "Marcus Johansson",
+      "image_urls": [
+        "https://picsum.photos/seed/arcteryx/400/300"
+      ],
+      "location": "Victoria, BC",
+      "created_at": 1742601600000,
+      "updated_at": 1742601600000
+    },
+    {
+      "id": "l019",
+      "title": "The 48 Laws of Power + Meditations Bundle",
+      "description": "Both books in excellent condition. Perfect for personal development readers.",
+      "price": 25.00,
+      "category": "BOOKS",
+      "seller_id": "u019",
+      "seller_name": "Elan Brightwell",
+      "image_urls": [
+        "https://picsum.photos/seed/books2/400/300"
+      ],
+      "location": "Regina, SK",
+      "created_at": 1742515200000,
+      "updated_at": 1742515200000
+    },
+    {
+      "id": "l020",
+      "title": "Specialized Rockhopper Expert 29 MTB – Large",
+      "description": "2021 model, Fox fork, SRAM drivetrain. Some trail dust but mechanically perfect. Serviced April 2026.",
+      "price": 1100.00,
+      "category": "SPORTS",
+      "seller_id": "u020",
+      "seller_name": "Rachel Kim",
+      "image_urls": [
+        "https://picsum.photos/seed/mtb/400/300"
+      ],
+      "location": "North Vancouver, BC",
+      "created_at": 1742428800000,
+      "updated_at": 1742428800000
+    }
+  ]
+}

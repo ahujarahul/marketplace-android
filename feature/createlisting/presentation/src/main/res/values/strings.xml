@@ -1,0 +1,15 @@
+<resources>
+    <string name="add_photo">Add photo</string>
+    <string name="category">Category</string>
+    <string name="listing_saved">Listing saved! It will sync when online</string>
+    <string name="new_listing">New listing</string>
+    <string name="back">Back</string>
+    <string name="title">Title *</string>
+    <string name="description">Description *</string>
+    <string name="price">Price (CAD) *</string>
+    <string name="location">Location *</string>
+    <string name="photos">Photos</string>
+    <string name="post_listing">Post Listing</string>
+    <string name="selected_image">Selected image</string>
+    <string name="remove_image">Remove image</string>
+</resources>

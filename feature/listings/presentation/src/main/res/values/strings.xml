@@ -1,0 +1,15 @@
+<resources>
+    <string name="search_listings">Search listings...</string>
+    <string name="no_listings_found">No listings found</string>
+    <string name="retry">Retry</string>
+    <string name="all">All</string>
+    <string name="favorites">Favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="add_from_favorites">Add from favorites</string>
+    <string name="status_pending_sync">⏳ Pending sync</string>
+    <string name="create_listing">Create listing</string>
+    <string name="marketplace">Marketplace</string>
+    <string name="sync_failed">Sync failed. Tap to retry</string>
+    <string name="pending_uploads">Pending uploads</string>
+    <string name="refresh">Refresh</string>
+</resources>
