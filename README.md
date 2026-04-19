@@ -13,7 +13,7 @@ and create new listings while offline. The app syncs automatically when connecti
 |----------------|--------------------------------|
 | Android Studio | Hedgehog (2023.1.1) or newer   |
 | JDK            | 17                             |
-| Android SDK    | API 35 (compile), API 26 (min) |
+| Android SDK    | API 36 (compile), API 26 (min) |
 | Gradle         | 8.4 (wrapper included)         |
 
 ### Run the app
